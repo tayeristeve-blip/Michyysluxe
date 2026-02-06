@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Michyysluxelashes - Price List</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+```
+    :root {
+        --cream: #fdf8f3;
+        --cream-dark: #f5e6d8;
+        --rose: #c77b82;
+        --rose-dark: #a85d66;
+        --charcoal: #2a2626;
+        --gold: #d4af37;
+        --gold-light: #e8c872;
+    }
+
+    body {
+        font-family: 'Montserrat', sans-serif;
+        background: linear-gradient(135deg, #fdf8f3 0%, #f5e6d8 50%, #eddcc9 100%);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem;
+        position: relative;
+        overflow-x: hidden;
+    }
+
+    body::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-image: 
+            radial-gradient(circle at 20% 50%, rgba(212, 165, 165, 0.05) 0%, transparent 50%),
+            radial-gradient(circle at 80% 80%, rgba(212, 175, 55, 0.03) 0%, transparent 50%);
+        pointer-events: none;
+    }
+
+    .container {
+        max-width: 900px;
+        width: 100%;
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(20px);
+        border-radius: 24px;
+        box-shadow: 
+            0 20px 60px rgba(0, 0, 0, 0.12),
+            0 8px 16px rgba(0, 0, 0, 0.08),
+            inset 0 1px 0 rgba(255, 255, 255, 1);
+        padding: 4rem 3rem;
+        position: relative;
+        animation: fadeInUp 0.8s ease-out;
+    }
+
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .container::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 4px;
+        background: linear-gradient(90deg, transparent, var(--gold), transparent);
+        border-radius: 24px 24px 0 0;
+    }
+
+    .header {
+        text-align: center;
+        margin-bottom: 3.5rem;
+        position: relative;
+    }
+
+    .floral-icon {
+        width: 80px;
+        height: 80px;
+        margin: 0 auto 1.5rem;
+        animation: floralFloat 3s ease-in-out infinite;
+    }
+
+    @keyframes floralFloat {
+        0%, 100% { transform: translateY(0px) rotate(0deg); }
+        50% { transform: translateY(-8px) rotate(2deg); }
+    }
+
+    .floral-icon svg {
+        width: 100%;
+        height: 100%;
+        stroke: var(--rose-dark);
+        fill: none;
+        stroke-width: 1.5;
+        filter: drop-shadow(0 2px 8px rgba(212, 165, 165, 0.2));
+    }
+
+    .brand-name {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: clamp(2.5rem, 5vw, 3.5rem);
+        font-weight: 300;
+        color: var(--charcoal);
+        letter-spacing: 0.05em;
+        margin-bottom: 0.5rem;
+        background: linear-gradient(135deg, var(--charcoal) 0%, var(--rose-dark) 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+
+    .subtitle {
+        font-size: 1.25rem;
+        font-weight: 300;
+        color: var(--rose);
+        letter-spacing: 0.3em;
+        text-transform: uppercase;
+    }
+
+    .divider {
+        width: 60px;
+        height: 1px;
+        background: linear-gradient(90deg, transparent, var(--gold), transparent);
+        margin: 2rem auto;
+    }
+
+    .section {
+        margin-bottom: 3rem;
+        animation: fadeIn 0.8s ease-out backwards;
+    }
+
+    .section:nth-child(1) { animation-delay: 0.2s; }
+    .section:nth-child(2) { animation-delay: 0.4s; }
+
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .section-title {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 1.75rem;
+        font-weight: 500;
+        color: var(--charcoal);
+        text-align: center;
+        margin-bottom: 2rem;
+        letter-spacing: 0.08em;
+        position: relative;
+        padding-bottom: 1rem;
+    }
+
+    .section-title::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 40px;
+        height: 2px;
+        background: var(--gold);
+    }
+
+    .price-grid {
+        display: grid;
+        gap: 1rem;
+    }
+
+    .price-item {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        align-items: center;
+        padding: 1.25rem 1.75rem;
+        background: linear-gradient(135deg, rgba(255, 255, 255, 1) 0%, rgba(245, 230, 216, 0.6) 100%);
+        border-radius: 16px;
+        border: 1px solid rgba(199, 123, 130, 0.25);
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        position: relative;
+        overflow: hidden;
+    }
+
+    .price-item::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.08), transparent);
+        transition: left 0.6s ease;
+    }
+
+    .price-item:hover::before {
+        left: 100%;
+    }
+
+    .price-item:hover {
+        transform: translateX(8px);
+        box-shadow: 
+            -8px 0 0 -6px var(--gold-light),
+            0 8px 24px rgba(0, 0, 0, 0.06);
+        border-color: var(--gold);
+    }
+
+    .service-name {
+        font-weight: 400;
+        font-size: 1.05rem;
+        color: var(--charcoal);
+        letter-spacing: 0.03em;
+    }
+
+    .price {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 1.5rem;
+        font-weight: 500;
+        color: var(--rose-dark);
+        letter-spacing: 0.02em;
+    }
+
+    .effects-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1rem;
+    }
+
+    .effect-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 1.5rem;
+        background: linear-gradient(135deg, rgba(255, 255, 255, 1) 0%, rgba(245, 230, 216, 0.5) 100%);
+        border-radius: 12px;
+        border: 1px solid rgba(199, 123, 130, 0.2);
+        transition: all 0.3s ease;
+    }
+
+    .effect-item:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+        border-color: var(--rose);
+    }
+
+    .effect-name {
+        font-size: 0.95rem;
+        color: var(--charcoal);
+        font-weight: 400;
+    }
+
+    .effect-price {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 1.25rem;
+        font-weight: 500;
+        color: var(--rose-dark);
+    }
+
+    .footer {
+        margin-top: 3rem;
+        padding-top: 2rem;
+        border-top: 1px solid rgba(212, 165, 165, 0.15);
+        text-align: center;
+    }
+
+    .footer-text {
+        font-size: 0.9rem;
+        color: var(--rose);
+        font-weight: 300;
+        letter-spacing: 0.05em;
+    }
+
+    .selected {
+        background: linear-gradient(135deg, rgba(212, 175, 55, 0.15) 0%, rgba(212, 165, 165, 0.15) 100%) !important;
+        border-color: var(--gold) !important;
+        box-shadow: 0 0 0 2px var(--gold-light);
+    }
+
+    .selected::after {
+        content: '✓';
+        position: absolute;
+        top: 50%;
+        right: 1rem;
+        transform: translateY(-50%);
+        width: 24px;
+        height: 24px;
+        background: var(--gold);
+        color: white;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.9rem;
+        animation: checkPop 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    }
+
+    @keyframes checkPop {
+        0% { transform: translateY(-50%) scale(0); }
+        100% { transform: translateY(-50%) scale(1); }
+    }
+
+    .price-item,
+    .effect-item {
+        cursor: pointer;
+        user-select: none;
+    }
+
+    .booking-panel {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: white;
+        box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.15);
+        padding: 2rem;
+        transform: translateY(100%);
+        transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        z-index: 1000;
+        max-height: 50vh;
+        overflow-y: auto;
+    }
+
+    .booking-panel.active {
+        transform: translateY(0);
+    }
+
+    .booking-content {
+        max-width: 900px;
+        margin: 0 auto;
+    }
+
+    .booking-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 1.5rem;
+    }
+
+    .booking-title {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 1.5rem;
+        color: var(--charcoal);
+    }
+
+    .close-btn {
+        background: none;
+        border: none;
+        font-size: 1.5rem;
+        color: var(--rose);
+        cursor: pointer;
+        width: 32px;
+        height: 32px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        transition: all 0.3s ease;
+    }
+
+    .close-btn:hover {
+        background: var(--cream);
+        transform: rotate(90deg);
+    }
+
+    .selected-services {
+        background: var(--cream);
+        padding: 1.5rem;
+        border-radius: 12px;
+        margin-bottom: 1.5rem;
+    }
+
+    .selected-services-title {
+        font-weight: 500;
+        color: var(--charcoal);
+        margin-bottom: 1rem;
+        font-size: 0.95rem;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+    }
+
+    .selected-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .service-tag {
+        background: white;
+        padding: 0.5rem 1rem;
+        border-radius: 20px;
+        font-size: 0.9rem;
+        color: var(--charcoal);
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        border: 1px solid var(--rose);
+    }
+
+    .service-tag .remove {
+        cursor: pointer;
+        color: var(--rose);
+        font-weight: bold;
+    }
+
+    .total-price {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 1.5rem;
+        color: var(--rose-dark);
+        font-weight: 500;
+        text-align: right;
+    }
+
+    .message-buttons {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1rem;
+    }
+
+    .message-btn {
+        padding: 1rem 2rem;
+        border: none;
+        border-radius: 12px;
+        font-size: 1rem;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        text-decoration: none;
+        font-family: 'Montserrat', sans-serif;
+    }
+
+    .whatsapp-btn {
+        background: #25D366;
+        color: white;
+    }
+
+    .whatsapp-btn:hover {
+        background: #20BA59;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(37, 211, 102, 0.3);
+    }
+
+    .sms-btn {
+        background: var(--rose-dark);
+        color: white;
+    }
+
+    .sms-btn:hover {
+        background: var(--rose);
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(184, 139, 139, 0.3);
+    }
+
+    .email-btn {
+        background: var(--gold);
+        color: white;
+    }
+
+    .email-btn:hover {
+        background: #c4a137;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
+    }
+
+    .empty-state {
+        text-align: center;
+        color: var(--rose);
+        padding: 2rem;
+        font-style: italic;
+    }
+
+    @media (max-width: 768px) {
+        .container {
+            padding: 3rem 2rem;
+        }
+
+        .effects-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .price-item {
+            padding: 1rem 1.25rem;
+        }
+
+        .booking-panel {
+            padding: 1.5rem;
+        }
+
+        .message-buttons {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+```
+
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="floral-icon">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50 80 Q45 65 35 60 Q25 55 20 50 Q25 45 35 40 Q45 35 50 20" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M50 20 Q55 35 65 40 Q75 45 80 50 Q75 55 65 60 Q55 65 50 80" stroke-linecap="round" stroke-linejoin="round"/>
+                    <ellipse cx="35" cy="35" rx="8" ry="12" transform="rotate(-30 35 35)" opacity="0.8"/>
+                    <ellipse cx="65" cy="35" rx="8" ry="12" transform="rotate(30 65 35)" opacity="0.8"/>
+                    <path d="M50 20 L50 85" stroke-width="2"/>
+                </svg>
+            </div>
+            <h1 class="brand-name">Michyysluxelashes</h1>
+            <p class="subtitle">Price List</p>
+        </header>
+
+```
+    <div class="divider"></div>
+
+    <section class="section">
+        <h2 class="section-title">Lash Extensions</h2>
+        <div class="price-grid">
+            <div class="price-item">
+                <span class="service-name">Classic Set</span>
+                <span class="price">8k</span>
+            </div>
+            <div class="price-item">
+                <span class="service-name">Hybrid Set</span>
+                <span class="price">10k</span>
+            </div>
+            <div class="price-item">
+                <span class="service-name">Volume Set</span>
+                <span class="price">12k</span>
+            </div>
+            <div class="price-item">
+                <span class="service-name">Wet Set</span>
+                <span class="price">14k</span>
+            </div>
+            <div class="price-item">
+                <span class="service-name">Anime Set</span>
+                <span class="price">16k</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Lash Effects</h2>
+        <div class="effects-grid">
+            <div class="effect-item">
+                <span class="effect-name">Cat-Eyes</span>
+                <span class="effect-price">2k</span>
+            </div>
+            <div class="effect-item">
+                <span class="effect-name">Wispy</span>
+                <span class="effect-price">3k</span>
+            </div>
+            <div class="effect-item">
+                <span class="effect-name">Doll Eyes</span>
+                <span class="effect-price">2k</span>
+            </div>
+            <div class="effect-item">
+                <span class="effect-name">Bottom Lash</span>
+                <span class="effect-price">5k</span>
+            </div>
+            <div class="effect-item">
+                <span class="effect-name">Open Eyes</span>
+                <span class="effect-price">5k</span>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p class="footer-text">Luxury Lash Artistry</p>
+    </footer>
+</div>
+
+<div class="booking-panel" id="bookingPanel">
+    <div class="booking-content">
+        <div class="booking-header">
+            <h3 class="booking-title">Your Selection</h3>
+            <button class="close-btn" onclick="closeBooking()">×</button>
+        </div>
+        <div id="selectionContent"></div>
+    </div>
+</div>
+
+<script>
+    let selectedServices = [];
+    
+    // Service prices
+    const servicePrices = {
+        'Classic Set': 8000,
+        'Hybrid Set': 10000,
+        'Volume Set': 12000,
+        'Wet Set': 14000,
+        'Anime Set': 16000,
+        'Cat-Eyes': 2000,
+        'Wispy': 3000,
+        'Doll Eyes': 2000,
+        'Bottom Lash': 5000,
+        'Open Eyes': 5000
+    };
+
+    // Add click handlers to all service items
+    document.querySelectorAll('.price-item, .effect-item').forEach(item => {
+        item.addEventListener('click', function() {
+            const serviceName = this.querySelector('.service-name, .effect-name').textContent;
+            toggleService(this, serviceName);
+        });
+    });
+
+    function toggleService(element, serviceName) {
+        element.classList.toggle('selected');
+        
+        if (element.classList.contains('selected')) {
+            if (!selectedServices.includes(serviceName)) {
+                selectedServices.push(serviceName);
+            }
+        } else {
+            selectedServices = selectedServices.filter(s => s !== serviceName);
+        }
+        
+        updateBookingPanel();
+    }
+
+    function removeService(serviceName) {
+        selectedServices = selectedServices.filter(s => s !== serviceName);
+        
+        // Remove visual selection
+        document.querySelectorAll('.price-item, .effect-item').forEach(item => {
+            const name = item.querySelector('.service-name, .effect-name').textContent;
+            if (name === serviceName) {
+                item.classList.remove('selected');
+            }
+        });
+        
+        updateBookingPanel();
+    }
+
+    function updateBookingPanel() {
+        const panel = document.getElementById('bookingPanel');
+        const content = document.getElementById('selectionContent');
+        
+        if (selectedServices.length === 0) {
+            panel.classList.remove('active');
+            return;
+        }
+        
+        panel.classList.add('active');
+        
+        // Calculate total
+        const total = selectedServices.reduce((sum, service) => {
+            return sum + (servicePrices[service] || 0);
+        }, 0);
+        
+        // Format total with thousands separator
+        const formattedTotal = total.toLocaleString();
+        
+        // Create message
+        const message = `Hi! I'd like to book the following services:%0A%0A${selectedServices.map(s => `• ${s}`).join('%0A')}%0A%0ATotal: ${formattedTotal}k%0A%0APlease let me know the available dates and payment details. Thank you!`;
+        
+        content.innerHTML = `
+            <div class="selected-services">
+                <div class="selected-services-title">Selected Services</div>
+                <div class="selected-list">
+                    ${selectedServices.map(service => `
+                        <div class="service-tag">
+                            ${service}
+                            <span class="remove" onclick="removeService('${service}')">×</span>
+                        </div>
+                    `).join('')}
+                </div>
+                <div class="total-price">Total: ${formattedTotal}k</div>
+            </div>
+            <div class="message-buttons">
+                <a href="https://wa.me/2348082082548?text=${message}" class="message-btn whatsapp-btn" target="_blank">
+                    <span>💬</span> WhatsApp
+                </a>
+                <a href="sms:+2348082082548?&body=${message}" class="message-btn sms-btn">
+                    <span>📱</span> Text Message
+                </a>
+                <a href="mailto:solomonmichelleuneh04@gmail.com?subject=Lash Extension Booking&body=${message.replace(/%0A/g, '%0D%0A')}" class="message-btn email-btn">
+                    <span>✉️</span> Email
+                </a>
+            </div>
+        `;
+    }
+
+    function closeBooking() {
+        document.getElementById('bookingPanel').classList.remove('active');
+    }
+
+    // Close panel when clicking outside
+    document.getElementById('bookingPanel').addEventListener('click', function(e) {
+        if (e.target === this) {
+            closeBooking();
+        }
+    });
+</script>
+```
+
+</body>
+</html>
